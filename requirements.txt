@@ -1,0 +1,8 @@
+torch==2.9.1
+opencv-python
+kornia
+Cython
+packaging
+onnxruntime-gpu>=1.23.2
+meson-python
+requests
